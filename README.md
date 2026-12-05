@@ -14,12 +14,12 @@ x install kcl
 
 ## Code insight
 
-Total: **178,261** lines of code across **3449** files in the top 5 languages.
+Total: **178,455** lines of code across **3451** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 130,534 | 4,798 | 11,446 | 407 |
-| K | 20,350 | 0 | 3,537 | 2557 |
+| Rust | 130,693 | 4,803 | 11,456 | 407 |
+| K | 20,385 | 0 | 3,549 | 2559 |
 | Json | 20,181 | 0 | 2 | 216 |
 | Yaml | 3,132 | 22 | 13 | 255 |
 | Python | 1,989 | 410 | 481 | 14 |
@@ -33,27 +33,27 @@ Total: **178,261** lines of code across **3449** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.3` (2026-11-17)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-04
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 2,453 · **Forks**: 177 · **Open issues**: 748 · **Contributors**: 66
+- **Stars**: 2,454 · **Forks**: 177 · **Open issues**: 748 · **Contributors**: 66
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 1311 · **Open PRs**: 2 · **Closed issues**: 734 · **Open issues**: 14 · **Commits**: 1402
+- **Releases**: 82 · **Merged PRs**: 1312 · **Open PRs**: 1 · **Closed issues**: 735 · **Open issues**: 13 · **Commits**: 1403
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 8 | 1 | 0 | 2 | 12 |
-| last60d | 2026-10-05 | 3 | 44 | 2 | 9 | 5 | 48 |
-| 90d | 2026-09-05 | 4 | 70 | 2 | 9 | 5 | 77 |
-| last180d | 2026-06-07 | 4 | 133 | 2 | 18 | 5 | 145 |
-| 360d | 2025-12-09 | 4 | 170 | 2 | 44 | 7 | 182 |
-| last720d | 2024-12-14 | 7 | 245 | 2 | 149 | 10 | 262 |
+| 30d | 2026-11-05 | 1 | 8 | 0 | 1 | 1 | 13 |
+| last60d | 2026-10-06 | 3 | 45 | 1 | 10 | 4 | 49 |
+| 90d | 2026-09-06 | 4 | 71 | 1 | 10 | 4 | 78 |
+| last180d | 2026-06-08 | 4 | 134 | 1 | 19 | 4 | 146 |
+| 360d | 2025-12-10 | 4 | 170 | 1 | 45 | 6 | 183 |
+| last720d | 2024-12-15 | 7 | 246 | 1 | 150 | 9 | 263 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for kcl lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:06:48Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:55:18Z._
