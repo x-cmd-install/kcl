@@ -14,11 +14,11 @@ x install kcl
 
 ## Code insight
 
-Total: **178,455** lines of code across **3451** files in the top 5 languages.
+Total: **178,484** lines of code across **3451** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 130,693 | 4,803 | 11,456 | 407 |
+| Rust | 130,722 | 4,815 | 11,456 | 407 |
 | K | 20,385 | 0 | 3,549 | 2559 |
 | Json | 20,181 | 0 | 2 | 216 |
 | Yaml | 3,132 | 22 | 13 | 255 |
@@ -33,27 +33,27 @@ Total: **178,455** lines of code across **3451** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.13.3` (2026-11-17)
-- **Last commit**: 2026-12-04
+- **Last commit**: 2026-12-08
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 2,455 · **Forks**: 177 · **Open issues**: 748 · **Contributors**: 66
+- **Stars**: 2,456 · **Forks**: 178 · **Open issues**: 748 · **Contributors**: 67
 
 ## Totals (cumulative)
 
-- **Releases**: 82 · **Merged PRs**: 1312 · **Open PRs**: 1 · **Closed issues**: 735 · **Open issues**: 13 · **Commits**: 1403
+- **Releases**: 82 · **Merged PRs**: 1314 · **Open PRs**: 1 · **Closed issues**: 736 · **Open issues**: 12 · **Commits**: 1405
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 8 | 0 | 1 | 1 | 10 |
-| last60d | 2026-10-07 | 3 | 42 | 1 | 9 | 4 | 43 |
-| 90d | 2026-09-07 | 4 | 71 | 1 | 10 | 4 | 78 |
-| last180d | 2026-06-09 | 4 | 134 | 1 | 19 | 4 | 145 |
-| 360d | 2025-12-11 | 4 | 170 | 1 | 45 | 6 | 182 |
-| last720d | 2024-12-16 | 7 | 246 | 1 | 150 | 9 | 263 |
+| 30d | 2026-11-08 | 1 | 10 | 0 | 2 | 0 | 12 |
+| last60d | 2026-10-09 | 2 | 43 | 1 | 9 | 3 | 45 |
+| 90d | 2026-09-09 | 4 | 73 | 1 | 11 | 3 | 80 |
+| last180d | 2026-06-11 | 4 | 135 | 1 | 20 | 3 | 147 |
+| 360d | 2025-12-13 | 4 | 172 | 1 | 46 | 5 | 184 |
+| last720d | 2024-12-18 | 6 | 245 | 1 | 150 | 8 | 261 |
 
 ## Release assets
 
@@ -83,4 +83,4 @@ Install metadata for kcl lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:30:42Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:51:46Z._
