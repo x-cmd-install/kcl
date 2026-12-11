@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3733820,
       "digest": "sha256:ef59bb315893bd17c0c1230ff7e20e8cec1a8259296bfcc207dc48d3fbfdd41c",
-      "download_count": 44,
+      "download_count": 53,
       "created_at": "2026-12-08T13:12:18Z",
       "updated_at": "2026-12-08T13:12:18Z",
       "browser_download_url": "https://github.com/kcl-lang/kcl/releases/download/v0.13.4/kcl-language-server-v0.13.4-darwin-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4014707,
       "digest": "sha256:076d7147a976f610ac02a4e7607742f2df96687b2490d8cc3386c8c20932a7b2",
-      "download_count": 35,
+      "download_count": 39,
       "created_at": "2026-12-08T13:12:18Z",
       "updated_at": "2026-12-08T13:12:18Z",
       "browser_download_url": "https://github.com/kcl-lang/kcl/releases/download/v0.13.4/kcl-language-server-v0.13.4-linux-amd64.tar.gz"
