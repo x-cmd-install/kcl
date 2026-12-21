@@ -48,12 +48,12 @@ Total: **178,484** lines of code across **3451** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 6 | 0 | 1 | 0 | 8 |
-| last60d | 2026-10-21 | 2 | 35 | 0 | 10 | 0 | 38 |
-| 90d | 2026-09-21 | 5 | 67 | 0 | 13 | 1 | 77 |
-| last180d | 2026-06-23 | 5 | 133 | 0 | 22 | 1 | 145 |
-| 360d | 2025-12-25 | 5 | 172 | 0 | 45 | 2 | 184 |
-| last720d | 2024-12-30 | 7 | 242 | 0 | 149 | 6 | 260 |
+| 30d | 2026-11-21 | 1 | 6 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-22 | 2 | 35 | 0 | 10 | 0 | 33 |
+| 90d | 2026-09-22 | 5 | 67 | 0 | 13 | 1 | 57 |
+| last180d | 2026-06-24 | 5 | 133 | 0 | 22 | 1 | 145 |
+| 360d | 2025-12-26 | 5 | 172 | 0 | 45 | 1 | 181 |
+| last720d | 2024-12-31 | 7 | 242 | 0 | 149 | 6 | 259 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for kcl lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T04:57:31Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:31:37Z._
