@@ -38,7 +38,7 @@ Total: **178,484** lines of code across **3451** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 2,458 · **Forks**: 179 · **Open issues**: 748 · **Contributors**: 67
+- **Stars**: 2,457 · **Forks**: 179 · **Open issues**: 748 · **Contributors**: 67
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **178,484** lines of code across **3451** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 4 | 0 | 1 | 0 | 4 |
-| last60d | 2026-10-25 | 2 | 33 | 0 | 10 | 0 | 33 |
-| 90d | 2026-09-25 | 5 | 56 | 0 | 13 | 1 | 57 |
-| last180d | 2026-06-27 | 5 | 133 | 0 | 20 | 1 | 145 |
-| 360d | 2025-12-29 | 5 | 172 | 0 | 45 | 1 | 181 |
-| last720d | 2025-01-03 | 7 | 242 | 0 | 147 | 6 | 258 |
+| 30d | 2026-11-25 | 1 | 4 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-26 | 2 | 32 | 0 | 10 | 0 | 33 |
+| 90d | 2026-09-26 | 4 | 53 | 0 | 13 | 1 | 57 |
+| last180d | 2026-06-28 | 5 | 133 | 0 | 20 | 1 | 145 |
+| 360d | 2025-12-30 | 5 | 171 | 0 | 45 | 1 | 181 |
+| last720d | 2025-01-04 | 7 | 241 | 0 | 147 | 6 | 258 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for kcl lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:05:22Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:55:29Z._
